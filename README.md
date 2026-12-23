@@ -4,6 +4,8 @@
 
 SimpleWhisper is a small Python CLI built on [faster-whisper](https://github.com/SYSTRAN/faster-whisper), a fast CTranslate2 implementation of OpenAI's Whisper. Model weights are **not bundled** with this project. They are downloaded on first use and cached on your machine, so every run after that works offline.
 
+![SimpleWhisper desktop app](assets/screenshot.png)
+
 ```
 $ simplewhisper
 
